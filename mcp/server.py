@@ -1,0 +1,1 @@
+def search_resources(skill): return [f'Resource for {skill}']
